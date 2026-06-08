@@ -1,0 +1,7 @@
+node_modules
+dist
+public/webview-ui
+*.ccx
+*.zip
+.DS_Store
+Thumbs.db
